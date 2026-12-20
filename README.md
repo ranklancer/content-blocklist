@@ -11,7 +11,6 @@
 *.exe
 *.bat
 *.cmd
-*.com
 *.cpl
 *.dll
 *.js
@@ -20,7 +19,6 @@
 *.msp
 *.pif
 *.scr
-*.vbs
 *.vbe
 *.wsf
 *.wsh
